@@ -74,7 +74,7 @@ create table evidence_chunks (
   source_file_id uuid references research_files(id) on delete cascade,
   chunk_text text not null,
   is_inferred boolean default false,
-  embedding vector(1536)
+  embedding vector(768)
 );
 
 -- HNSW index for fast similarity search

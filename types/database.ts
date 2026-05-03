@@ -151,7 +151,7 @@ export type Database = {
       evidence_chunks: {
         Row: {
           id: string
-          persona_element_id: string
+          persona_element_id: string | null
           source_file_id: string
           chunk_text: string
           is_inferred: boolean
@@ -159,7 +159,7 @@ export type Database = {
         }
         Insert: {
           id?: string
-          persona_element_id: string
+          persona_element_id?: string | null
           source_file_id: string
           chunk_text: string
           is_inferred?: boolean
@@ -167,7 +167,7 @@ export type Database = {
         }
         Update: {
           id?: string
-          persona_element_id?: string
+          persona_element_id?: string | null
           source_file_id?: string
           chunk_text?: string
           is_inferred?: boolean
