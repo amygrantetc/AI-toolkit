@@ -9,7 +9,7 @@
     "lint": "eslint"
   },
   "dependencies": {
-    "@anthropic-ai/sdk": "^0.92.0",
+    "@google/generative-ai": "^0.24.1",
     "@langchain/community": "^0.3.59",
     "@langchain/core": "^0.3.80",
     "@supabase/ssr": "^0.10.2",
